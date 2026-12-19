@@ -1,0 +1,67 @@
+{
+  "task": "multiclass",
+  "model": "cnn",
+  "img_size": 224,
+  "test": {
+    "accuracy": 0.9154040404040404,
+    "balanced_accuracy": 0.914188136277241,
+    "per_class": {
+      "glioma": {
+        "precision": 0.9772727272727273,
+        "recall": 0.7797927461139896,
+        "f1-score": 0.8674351585014409,
+        "support": 386.0
+      },
+      "meningioma": {
+        "precision": 0.8554216867469879,
+        "recall": 0.8919597989949749,
+        "f1-score": 0.8733087330873309,
+        "support": 398.0
+      },
+      "notumor": {
+        "precision": 0.8946188340807175,
+        "recall": 0.9975,
+        "f1-score": 0.9432624113475178,
+        "support": 400.0
+      },
+      "pituitary": {
+        "precision": 0.9518072289156626,
+        "recall": 0.9875,
+        "f1-score": 0.9693251533742331,
+        "support": 400.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        301,
+        55,
+        29,
+        1
+      ],
+      [
+        6,
+        355,
+        18,
+        19
+      ],
+      [
+        1,
+        0,
+        399,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        395
+      ]
+    ]
+  },
+  "efficiency": {
+    "total_params": 1173668,
+    "trained_params": 1173668,
+    "checkpoint_mb": 4.5,
+    "cpu_latency_ms": 5.42
+  }
+}

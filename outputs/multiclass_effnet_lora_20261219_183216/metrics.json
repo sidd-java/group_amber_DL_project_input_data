@@ -1,0 +1,67 @@
+{
+  "task": "multiclass",
+  "model": "effnet_lora",
+  "img_size": 224,
+  "test": {
+    "accuracy": 0.9602272727272727,
+    "balanced_accuracy": 0.959362534824381,
+    "per_class": {
+      "glioma": {
+        "precision": 1.0,
+        "recall": 0.8575129533678757,
+        "f1-score": 0.9232914923291492,
+        "support": 386.0
+      },
+      "meningioma": {
+        "precision": 0.9076212471131639,
+        "recall": 0.9874371859296482,
+        "f1-score": 0.9458483754512635,
+        "support": 398.0
+      },
+      "notumor": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1-score": 0.975609756097561,
+        "support": 400.0
+      },
+      "pituitary": {
+        "precision": 0.9925,
+        "recall": 0.9925,
+        "f1-score": 0.9925,
+        "support": 400.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        331,
+        37,
+        17,
+        1
+      ],
+      [
+        0,
+        393,
+        3,
+        2
+      ],
+      [
+        0,
+        0,
+        400,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        397
+      ]
+    ]
+  },
+  "efficiency": {
+    "total_params": 4344384,
+    "trained_params": 336836,
+    "checkpoint_mb": 16.89,
+    "cpu_latency_ms": 14.05
+  }
+}

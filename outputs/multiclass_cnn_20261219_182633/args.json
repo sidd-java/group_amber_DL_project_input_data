@@ -1,0 +1,20 @@
+{
+  "task": "multiclass",
+  "model": "cnn",
+  "img_size": 224,
+  "epochs": 40,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 8,
+  "no_class_weights": false,
+  "no_pretrained": false,
+  "lora_rank": null,
+  "lora_alpha": null,
+  "lora_dropout": null,
+  "backbone_lr": null,
+  "warmup_epochs": null,
+  "num_workers": 2,
+  "seed": 42,
+  "max_batches": 0
+}
